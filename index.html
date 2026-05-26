@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>音乐课件生成工作台</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="课件流程">
+        <div class="brand">
+          <div class="brand-mark">乐</div>
+          <div>
+            <strong>音乐课件工作台</strong>
+            <span>内部预览版</span>
+          </div>
+        </div>
+        <nav class="flow-nav" id="flowNav"></nav>
+        <div class="sidebar-footer">
+          <span>当前项目</span>
+          <strong>《绿色的祖国》</strong>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">人教版（2024）一年级下册 · 第三单元《绿色家园》</p>
+            <h1>《绿色的祖国》课件生成流程</h1>
+          </div>
+          <div class="project-meta">
+            <span>唱歌综合课</span>
+            <span>40分钟</span>
+            <span>3D卡通动态风</span>
+          </div>
+        </header>
+
+        <section class="status-strip" id="statusStrip" aria-label="生成状态"></section>
+
+        <section class="content-grid">
+          <div class="main-panel" id="mainPanel"></div>
+          <aside class="inspector" id="inspector"></aside>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
