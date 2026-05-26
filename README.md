@@ -2,6 +2,10 @@
 
 这是给音乐老师看的内部流程原型，当前内置项目为人教版一年级下册《绿色的祖国》。
 
+在线访问：
+
+https://momcare2024.github.io/music-courseware-workbench/
+
 打开方式：
 
 ```bash
